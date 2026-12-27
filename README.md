@@ -2,7 +2,7 @@
 
 # Online2MP3
 
-Copy a link from YouTube, Instagram, SoundCloud or almost any other site, press Return, and the MP3 or the video lands on your Desktop.
+Copy a link from YouTube, Instagram, SoundCloud or almost any other site, press Return, and the MP3 or the video is saved in the folder you choose.
 
 ## Install it on a Mac
 
@@ -18,7 +18,7 @@ Or by hand: [download Online2MP3.dmg](https://github.com/CiprianVatamanu/Online2
 
 1. Copy the link of a video, song or playlist.
 2. Open **Online2MP3** — the link appears right away, or press **⌘V** to paste.
-3. Choose **MP3** or **Video** and press **Return**. The file is saved to your Desktop.
+3. Choose **MP3** or **Video** and press **Return**. Pick a folder, and the file is saved there.
 
 ## Updates
 
