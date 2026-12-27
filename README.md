@@ -22,7 +22,7 @@ Or by hand: [download Online2MP3.dmg](https://github.com/CiprianVatamanu/Online2
 
 ## Updates
 
-The app tells you when there is a new version: click **Update**. Coming from *YouTube to MP3* (1.2.0 or older)? Run the Terminal command above once; it replaces the old app.
+The app tells you when there is a new version: click **Update**. Coming from *YouTube to MP3* (1.2.0 or older)? Run the Terminal command above once; it replaces the old app. Installed by hand instead, Online2MP3 removes the old app the first time it opens.
 
 ---
 
