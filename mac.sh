@@ -34,7 +34,8 @@ install() {
   new=$(basename "$(ls -d "$work/installer/"*.app | head -1)")
   mkdir "$work/new" "$work/old"
   ditto "$work/installer/$new" "$work/new/$new"
-  codesign --verify --deep --strict -R='anchor apple generic and certificate leaf[subject.OU] = "S3QBKC9M56"' "$work/new/$new" \
+  # Signed with the app's own certificate, or by the maker's team at Apple (up to 1.5.1).
+  codesign --verify --deep --strict -R='certificate leaf = H"6b1421760c5e5f2ef1d95c014c7a28bba2403ce2" or (anchor apple generic and certificate leaf[subject.OU] = "S3QBKC9M56")' "$work/new/$new" \
     || stop "The downloaded app isn't signed by its maker. Nothing was changed."
   app="$place/$new"
   id=$(plutil -extract CFBundleIdentifier raw -o - "$work/new/$new/Contents/Info.plist")
